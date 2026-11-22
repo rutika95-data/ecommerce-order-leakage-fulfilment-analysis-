@@ -61,10 +61,10 @@ All figures below are shown on the Power BI dashboard.
 
 ## Data Source
 
-- Public Amazon.in seller sales dataset from Kaggle: [add dataset name and link]
+- Public Amazon.in seller sales dataset from Kaggle: [https://www.kaggle.com/datasets/regulad/amazon]
 - File used: `Amazon_Sale_Data.csv`, 128,975 rows and 24 columns
 - Period: 31 March 2022 to 29 June 2022 (only 31 March falls in March, so the monthly view starts in April)
-- Licence: [add the licence shown on the dataset page]
+  
 
 The raw data file is not included in this repository. Download it from the link above.
 
@@ -226,6 +226,6 @@ ecommerce-order-leakage-fulfilment-analysis/
 
 I am an entry-level data analyst building SQL and Power BI projects.
 
-- Name: [your name]
-- LinkedIn: [your LinkedIn link]
-- GitHub: [your GitHub link]
+- Name: Rutika
+- LinkedIn:https://www.linkedin.com/in/rutika-musale-597a6739b 
+  
