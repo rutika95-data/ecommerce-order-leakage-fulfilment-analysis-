@@ -226,6 +226,7 @@ ecommerce-order-leakage-fulfilment-analysis/
 
 I am an entry-level data analyst building SQL and Power BI projects.
 
-- Name: Rutika
+- Name: Rutika Musale.
+- 
 - LinkedIn:https://www.linkedin.com/in/rutika-musale-597a6739b 
   
