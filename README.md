@@ -2,7 +2,7 @@
 
 **PostgreSQL + Power BI | Amazon.in seller order data, April to June 2022**
 
-![Dashboard](Dashboard.png.png)
+![Dashboard](Dashboard.png)
 
 
 ## Project Overview
